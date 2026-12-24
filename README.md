@@ -2,6 +2,8 @@
 
 # Intelligency360 – Test Technique Frontend
 
+[![CI](https://github.com/Polsa229/intelligency360/actions/workflows/ci.yml/badge.svg)](https://github.com/Polsa229/intelligency360/actions/workflows/ci.yml)
+
 ## 📌 Contexte
 Ce projet a été réalisé dans le cadre d’un test technique Frontend.
 L’objectif est d’intégrer des interfaces issues de maquettes Figma en Vue 3,
